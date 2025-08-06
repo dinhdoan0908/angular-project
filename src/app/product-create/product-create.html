@@ -1,0 +1,22 @@
+<form #productForm="ngForm" (ngSubmit)="handleSubmit(productForm)">
+  <div class="form-group">
+    <label for="text">Name</label>
+    <input type="text" class="form-control" id="name" name="name" required [(ngModel)]="product.name" #name="ngModel"
+      [ngClass]="{'is-invalid': name.invalid && name.touched}" />
+  </div>
+  <!-- <div *ngIf="title.invalid && title.touched" class="invalid-feedback">
+    <div *ngIf="title.errors?.['required']">Name is required.</div>
+    <div *ngIf="title.errors?.['minlength']">
+      Name must be at least 3 characters long.
+    </div>
+
+  </div> -->
+  <div class="form-group">
+    <label for="text">Price</label>
+    <input type="number" class="form-control" id="price" name="price" required [(ngModel)]="product.price"
+      #price="ngModel" [ngClass]="{'is-invalid': price.invalid && price.touched}" />
+  </div>
+
+
+  <button type="submit" class="btn btn-primary">Thêm sản phẩm</button>
+</form>

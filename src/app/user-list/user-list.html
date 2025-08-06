@@ -1,0 +1,26 @@
+<div class="container">
+  <h2>Danh sách người dùng</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Tên</th>
+        <th>Email</th>
+        <th>Vai trò</th>
+        <th>Trạng thái</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let user of users">
+        <td>{{ user.name }}</td>
+        <td>{{ user.email }}</td>
+        <td>{{ user.role }}</td>
+        <td>
+          <span [class.active]="user.status" [class.inactive]="!user.status">
+            {{ user.status ? 'Hoạt động' : 'Đã khóa' }}
+          </span>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

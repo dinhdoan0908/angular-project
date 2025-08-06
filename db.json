@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": "ef6b",
+      "name": "ao mua",
+      "price": 4,
+      "inStock": true
+    },
+    {
+      "id": "63d7",
+      "name": "aaaaaaaaaaaaaaaaaaaaaaa",
+      "price": 111111
+    },
+    {
+      "id": "94c3",
+      "name": "13123123",
+      "price": 123123
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Điện thoại"
+    },
+    {
+      "id": "2",
+      "name": "Lap top"
+    },
+    {
+      "id": "3",
+      "name": "Iphone"
+    },
+    {
+      "id": "4",
+      "name": "Điện thoại"
+    },
+    {
+      "id": "5",
+      "name": "Điện thoại"
+    }
+  ],
+
+  "users": []
+}

@@ -1,0 +1,17 @@
+<form [formGroup]="productForm" (ngSubmit)="handleSubmit()">
+  <div class="mb-3">
+    <label for="title" class="form-label">Title</label>
+    <input type="title" class="form-control" id="title" aria-describedby="title" formControlName="title">
+
+  </div>
+  <div class="mb-3">
+    <label for="image" class="form-label">image</label>
+    <input type="text" class="form-control" id="image" formControlName="image">
+  </div>
+  <div class="mb-3">
+    <label for="price" class="form-label">Price</label>
+    <input type="price" class="form-control" id="price" formControlName="price">
+  </div>
+
+  <button type="submit" class="btn btn-primary">Submit</button>
+</form>
